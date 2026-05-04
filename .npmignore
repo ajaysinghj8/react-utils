@@ -1,0 +1,9 @@
+src/
+tests/
+*.config.ts
+*.config.cjs
+tsconfig*.json
+.eslintrc.cjs
+.prettierrc
+coverage/
+node_modules/

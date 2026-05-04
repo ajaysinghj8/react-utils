@@ -4,9 +4,10 @@ export { useAsync, useFetch, useDebounce, useThrottle, useService } from './Hook
 export { useMediaQuery, useClickOutside, useWindowSize, useIntersectionObserver } from './Hooks/dom';
 export type { IAsyncState, IError } from './Hooks/async';
 
-export { ErrorBoundary, Portal, If, Show, Slot, AsyncBoundary, CountDown, useInview, InviewMonitor, InviewContainer, InviewItem, InviewContainerContext } from './components';
+export { ErrorBoundary, Portal, If, Show, Slot, AsyncBoundary, CountDown, LoadingIndicator, useInview, InviewMonitor, InviewContainer, InviewItem, InviewContainerContext } from './components';
 export type {
 	ICountDownProps,
+	ILoadingIndicatorProps,
 	IInviewEvent,
 	IInviewContainerEvent,
 	IInviewBestMatchEvent,
@@ -28,11 +29,20 @@ export {
 	formatCurrency,
 	formatNumber,
 	formatBooleanValue,
+	formatNameInitials,
 	dateDifference,
 	getColorByStatus,
 	STATUS_COLOR_MAP,
+	lazyLoad,
+	request,
+	ResponseError,
+	capitalizeFirstLetter,
+	randomStr,
+	previewLines,
+	getRandomColor,
+	isValidURL,
 } from './utils';
-export type { IZipEntry } from './utils';
+export type { IZipEntry, ILazyLoadOptions } from './utils';
 
 export { PermissionProvider, usePermissions, useHasAccessTo, Authorized, withPermission } from './Authorized';
 export type {

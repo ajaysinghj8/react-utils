@@ -5,6 +5,8 @@ export { Slot } from './Slot';
 export { AsyncBoundary } from './AsyncBoundary';
 export { CountDown } from './CountDown';
 export type { ICountDownProps } from './CountDown';
+export { LoadingIndicator } from './LoadingIndicator';
+export type { ILoadingIndicatorProps } from './LoadingIndicator';
 export { useInview, InviewMonitor, InviewContainer, InviewItem, InviewContainerContext } from './Inview';
 export type {
 	IInviewEvent,

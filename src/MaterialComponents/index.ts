@@ -18,6 +18,8 @@ export { ExportTable } from './ExportTable';
 export type { IExportTableProps } from './ExportTable';
 export { DataTable } from './DataTable';
 export type { IDataTableProps, IPagedResponse } from './DataTable';
+export { NameAvatar } from './NameAvatar';
+export type { INameAvatarProps } from './NameAvatar';
 export { ImageViewer } from './ImageViewer';
 export type { IImageViewerProps } from './ImageViewer';
 export { DocumentViewer } from './DocumentViewer';

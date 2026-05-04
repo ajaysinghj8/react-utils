@@ -94,3 +94,16 @@ export const getColorByStatus = (status: string, overrides?: Record<string, stri
 	const map = overrides ? { ...STATUS_COLOR_MAP, ...overrides } : STATUS_COLOR_MAP;
 	return map[status] ?? 'black';
 };
+
+/**
+ * Extract initials from a full name — first letter of the first word and
+ * first letter of the last word, both uppercased.
+ * Single-word names return just the first letter.
+ * @example formatNameInitials('John Doe') → 'JD'
+ * @example formatNameInitials('Alice')    → 'A'
+ */
+export const formatNameInitials = (name: string): string => {
+	const words = name.trim().split(/\s+/);
+	if (words.length === 1) return words[0].charAt(0).toUpperCase();
+	return words[0].charAt(0).toUpperCase() + words[words.length - 1].charAt(0).toUpperCase();
+};

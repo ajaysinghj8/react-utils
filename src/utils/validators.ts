@@ -19,3 +19,8 @@ export const isValidPincode = (value: string): boolean => PINCODE_REGEX.test(val
 
 /** Returns true if the value contains only digits. */
 export const isNumeric = (value: string): boolean => NUMBER_REGEX.test(value);
+
+/** Returns true if `str` is a valid absolute URL (uses the native URL constructor). */
+export const isValidURL = (str: string): boolean => {
+	try { return !!new URL(str); } catch { return false; }
+};

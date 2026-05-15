@@ -1,6 +1,6 @@
-import React, { useContext } from 'react';
+import React from 'react';
 import Modal from '../Modal/Modal';
-import { ActionContext } from './ActionContext';
+import { useActionContext } from './ActionContext';
 
 interface IActionModalProps {
 	title: string;
@@ -9,7 +9,7 @@ interface IActionModalProps {
 }
 
 const ActionModal: React.FC<IActionModalProps> = ({ title, children, width = '500px' }) => {
-	const { closeModal, loading } = useContext(ActionContext);
+	const { closeModal, loading } = useActionContext();
 	return (
 		<Modal title={title} onClose={closeModal} loading={loading} width={width} disableBackdropClose={loading}>
 			{children}

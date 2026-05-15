@@ -1,6 +1,6 @@
 import { useCallback, useState, type Dispatch, type SetStateAction } from 'react';
 
-type IUseToggleReturn = [boolean, () => void, Dispatch<SetStateAction<boolean>>];
+export type IUseToggleReturn = [boolean, () => void, Dispatch<SetStateAction<boolean>>];
 
 export function useToggle(initialValue = false): IUseToggleReturn {
 	const [state, setState] = useState(initialValue);

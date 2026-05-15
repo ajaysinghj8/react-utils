@@ -2,7 +2,7 @@ import React from 'react';
 import Typography from '@material-ui/core/Typography';
 import { makeStyles } from '@material-ui/core/styles';
 
-interface IProps {
+export interface INoDataContainerProps {
 	children?: React.ReactNode;
 }
 
@@ -16,7 +16,7 @@ const useStyles = makeStyles(() => ({
 	},
 }));
 
-const NoDataContainer: React.FC<IProps> = ({ children }) => {
+const NoDataContainer: React.FC<INoDataContainerProps> = ({ children }) => {
 	const classes = useStyles();
 	return (
 		<Typography variant="caption" className={classes.nodata}>

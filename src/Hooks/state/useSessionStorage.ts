@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 
-interface IUseSessionStorageOptions<T> {
+export interface IUseSessionStorageOptions<T> {
 	serializer?: (value: T) => string;
 	deserializer?: (raw: string) => T;
 }

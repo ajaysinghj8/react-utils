@@ -16,7 +16,7 @@ export default defineConfig({
 	sourcemap: true,
 	clean: true,
 	dts: false,
-	external: ['react', 'react-dom', '@material-ui/core', '@material-ui/icons', '@material-ui/lab', 'clsx', 'lodash.memoize', 'axios', 'jszip', 'date-fns', 'compressorjs'],
+	external: ['react', 'react-dom', '@material-ui/core', '@material-ui/icons', '@material-ui/lab', 'clsx', 'axios', 'jszip', 'date-fns', 'compressorjs'],
 	treeshake: true,
 	esbuildOptions(options) {
 		options.jsx = 'automatic';

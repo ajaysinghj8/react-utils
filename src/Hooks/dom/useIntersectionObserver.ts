@@ -15,7 +15,6 @@ export function useIntersectionObserver<T extends HTMLElement>(
 		return () => observer.disconnect();
 	// options object identity is caller's responsibility
 	// eslint-disable-next-line react-hooks/exhaustive-deps
-	// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, []);
 
 	return [ref, entry];

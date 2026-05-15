@@ -1,8 +1,23 @@
 export { useMountEffect, useUnmountEffect, useIsFirstRender } from './Hooks/lifecycle';
 export { useToggle, usePrevious, useCounter, useLocalStorage, useSessionStorage } from './Hooks/state';
+export type {
+	IUseToggleReturn,
+	IUseCounterOptions,
+	IUseCounterReturn,
+	IUseLocalStorageOptions,
+	ISetValue,
+	IUseSessionStorageOptions,
+} from './Hooks/state';
 export { useAsync, useFetch, useDebounce, useThrottle, useService } from './Hooks/async';
+export type {
+	IAsyncState,
+	IUseAsyncOptions,
+	IUseAsyncReturn,
+	IUseFetchOptions,
+	IUseFetchReturn,
+	IError,
+} from './Hooks/async';
 export { useMediaQuery, useClickOutside, useWindowSize, useIntersectionObserver } from './Hooks/dom';
-export type { IAsyncState, IError } from './Hooks/async';
 
 export { ErrorBoundary, Portal, If, Show, Slot, AsyncBoundary, CountDown, LoadingIndicator, useInview, InviewMonitor, InviewContainer, InviewItem, InviewContainerContext } from './components';
 export type {

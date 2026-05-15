@@ -25,11 +25,11 @@ function reducer<T, E>(state: IAsyncState<T, E>, action: IAction<T, E>): IAsyncS
 	}
 }
 
-interface IUseAsyncOptions {
+export interface IUseAsyncOptions {
 	immediate?: boolean;
 }
 
-interface IUseAsyncReturn<T, E> {
+export interface IUseAsyncReturn<T, E> {
 	state: IAsyncState<T, E>;
 	execute: () => Promise<void>;
 }

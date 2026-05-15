@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 
-interface IUseLocalStorageOptions<T> {
+export interface IUseLocalStorageOptions<T> {
 	serializer?: (value: T) => string;
 	deserializer?: (raw: string) => T;
 }
 
-type ISetValue<T> = (value: T | ((prev: T) => T)) => void;
+export type ISetValue<T> = (value: T | ((prev: T) => T)) => void;
 
 export function useLocalStorage<T>(
 	key: string,

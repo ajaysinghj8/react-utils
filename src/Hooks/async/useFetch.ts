@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useReducer, useRef } from 'react';
 import type { IAsyncState } from './useAsync';
 
-interface IUseFetchOptions extends RequestInit {
+export interface IUseFetchOptions extends RequestInit {
 	skip?: boolean;
 }
 
-interface IUseFetchReturn<T> {
+export interface IUseFetchReturn<T> {
 	state: IAsyncState<T>;
 	refetch: () => void;
 }

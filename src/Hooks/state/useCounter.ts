@@ -1,13 +1,13 @@
 import { useCallback, useState } from 'react';
 
-interface IUseCounterOptions {
+export interface IUseCounterOptions {
 	initial?: number;
 	min?: number;
 	max?: number;
 	step?: number;
 }
 
-interface IUseCounterReturn {
+export interface IUseCounterReturn {
 	count: number;
 	increment: () => void;
 	decrement: () => void;

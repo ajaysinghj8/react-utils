@@ -4,7 +4,7 @@ import Divider from '@material-ui/core/Divider';
 import { makeStyles } from '@material-ui/core/styles';
 import Typography from '@material-ui/core/Typography';
 
-interface IProps {
+export interface ICardHeaderProps {
 	title: string;
 	divider?: boolean;
 	mb?: number;
@@ -17,7 +17,7 @@ const useStyles = makeStyles((theme) => ({
 	},
 }));
 
-const CardHeader: React.FC<IProps> = ({ title, divider = false, mb = 1.5 }) => {
+const CardHeader: React.FC<ICardHeaderProps> = ({ title, divider = false, mb = 1.5 }) => {
 	const classes = useStyles();
 	return (
 		<Box mb={mb}>

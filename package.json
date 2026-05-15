@@ -75,7 +75,6 @@
 		"clsx": ">=1.0.0",
 		"date-fns": ">=2.0.0",
 		"jszip": ">=3.0.0",
-		"lodash.memoize": ">=4.0.0",
 		"react": ">=16.13.1",
 		"react-dom": ">=16.13.1"
 	},
@@ -102,9 +101,6 @@
 			"optional": true
 		},
 		"jszip": {
-			"optional": true
-		},
-		"lodash.memoize": {
 			"optional": true
 		}
 	},

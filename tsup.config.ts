@@ -6,7 +6,7 @@ export default defineConfig({
 		'Hooks/index': 'src/Hooks/index.ts',
 		'components/index': 'src/components/index.ts',
 		'Authorized/index': 'src/Authorized/index.ts',
-		'mui/index': 'src/mui/index.ts',
+		'Mui/index': 'src/Mui/index.ts',
 		'utils/index': 'src/utils/index.ts',
 	},
 	outDir: 'dist',

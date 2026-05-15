@@ -39,9 +39,9 @@
 			"require": "./dist/cjs/Authorized/index.cjs"
 		},
 		"./material": {
-			"types": "./dist/types/mui/index.d.ts",
-			"import": "./dist/esm/mui/index.js",
-			"require": "./dist/cjs/mui/index.cjs"
+			"types": "./dist/types/Mui/index.d.ts",
+			"import": "./dist/esm/Mui/index.js",
+			"require": "./dist/cjs/Mui/index.cjs"
 		},
 		"./utils": {
 			"types": "./dist/types/utils/index.d.ts",
